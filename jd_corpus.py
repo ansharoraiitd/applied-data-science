@@ -1,6 +1,7 @@
 """
 jd_corpus.py
 Real corpus of job descriptions from your own campus placement season.
+Used for topic modeling and multi-label classification this week.
 """
 
 JD_CORPUS = [
@@ -13,18 +14,15 @@ JD_CORPUS = [
     {"title": "Data Scientist 1 - Navi",
      "text": "Lending Collections KYC UPI Growth Ads recommendation applying machine learning deep learning GenAI techniques. Computer vision tabular data natural language processing speech recognition. Python SQL pyspark scala pandas scikit-learn TensorFlow PyTorch.",
      "tags": ["deep_learning", "nlp", "computer_vision", "genai", "sql"]},
-    {"title": "Applied Data Scientist - Honda",
-     "text": "Advanced safety autonomous driving systems. Analyze real world test data probe data sensing data simulations. Advanced analytics automation ML and Gen AI techniques for intelligent data analysis. VLM LLM RAG pipeline Agentic frameworks LangChain CrewAI MCP. Sentiment Analysis Predictive Analysis.",
-     "tags": ["genai", "llm", "rag", "sensor_data"]},
+    {"title": "Data Scientist - Aviso",
+     "text": "Machine Learning models solving hard real world enterprise problems architecting scalable infrastructure. Feature engineering text image speech processing. NLP models large scale datasets advanced NLP ML deep learning DL techniques. Social graph sales data matching sales activity Conversational intelligence platform NLP Deep Learning Computer Vision.",
+     "tags": ["nlp", "deep_learning", "computer_vision"]},
     {"title": "Data Scientist I - McKinsey QuantumBlack",
      "text": "Build complex innovative ML systems accelerate AI work. PySpark PyData Airflow Databricks Kedro Dask RAPIDS Docker Kubernetes AWS GCP Azure. Advanced machine learning statistical methods GenAI application development RAG Agentic flows API integration orchestration LangChain CrewAI AutoGen.",
      "tags": ["big_data", "cloud", "genai", "rag", "mlops"]},
     {"title": "Management Trainee Data Science - American Express",
      "text": "Risk fraud marketing decision science analytics AI ML models. Underwriting creditworthiness customer management dynamic lending decisions fraud prevention customer experience loyalty engagement digital platforms AI Labs finance analytics independent risk management. Python Hive PySpark advanced Machine Learning Deep Learning AI algorithms.",
      "tags": ["fraud", "classical_ml", "deep_learning", "big_data"]},
-    {"title": "Data Scientist - Aviso",
-     "text": "Machine Learning models solving hard real world enterprise problems architecting scalable infrastructure. Feature engineering text image speech processing. NLP models large scale datasets advanced NLP ML deep learning DL techniques. Social graph sales data matching sales activity Conversational intelligence platform NLP Deep Learning Computer Vision.",
-     "tags": ["nlp", "deep_learning", "computer_vision"]},
     {"title": "Associate Software Engineer Data Science - CBRE",
      "text": "Real estate data driven insights generative AI retrieval augmented generation RAG large language models LLMs. Predictive modeling property values rental yields demand forecasting. GenAI LLMs RAG techniques text data automate content creation. SQL NoSQL databases MSSQL Postgres Snowflake Azure AWS GCP k-NN Naive Bayes SVM Decision Forests Tableau PowerBI.",
      "tags": ["genai", "llm", "rag", "sql", "forecasting"]},
@@ -58,9 +56,6 @@ JD_CORPUS = [
     {"title": "Trainee Technology Data Scientist - Fresher role",
      "text": "AI Machine Learning fresher generative AI agentic AI applications senior mentorship. Basic AI ML concepts data preparation model building evaluation. Linear algebra probability statistics AI ML libraries NumPy Pandas scikit-learn TensorFlow PyTorch Hugging Face LangChain OpenAI APIs.",
      "tags": ["genai", "statistics", "classical_ml"]},
-    {"title": "Data Scientist Machine Learning Engineer",
-     "text": "AI solutions generative AI cutting edge AI models capabilities. Deep understanding AI technologies latest trends. Design build state of the art AI solutions research evaluation advanced AI techniques evaluation metrics generative AI outputs. Machine learning deep learning generative AI techniques TensorFlow PyTorch.",
-     "tags": ["genai", "deep_learning"]},
     {"title": "Senior Associate Data Science - Publicis Sapient L1",
      "text": "Educate teams conceptual models problem solving machine learning realm translate goals objectives data driven solutions. Marketing tactics optimization metrics campaigns customer segmentations media advertising recommender systems fraud analytics personalization forecasting Hadoop Spark NoSQL MongoDB Cassandra HBase Reinforcement Learning.",
      "tags": ["recommenders", "forecasting", "big_data"]},
