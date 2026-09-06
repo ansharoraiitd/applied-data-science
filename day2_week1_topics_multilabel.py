@@ -29,7 +29,14 @@ print(f"\nUnique tags across corpus ({len(mlb.classes_)}): {list(mlb.classes_)}"
 # Trained and evaluated on the SAME 24 documents -- corpus is small,
 # this is a fit-quality check, not a generalization claim.
 classifier = train_multilabel_classifier(tfidf_vectors, y)
-predictions = evaluate_multilabel(classifier, tfidf_vectors, y, mlb.classes_)
+#predictions = evaluate_multilabel(classifier, tfidf_vectors, y, mlb.classes_)
+predictions = evaluate_multilabel(
+    classifier,
+    tfidf_vectors,
+    y,
+    mlb.classes_,
+    threshold=0.30
+)
 
 print("\nSample predictions vs actual tags (first 3 docs):")
 for i in range(3):

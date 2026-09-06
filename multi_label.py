@@ -20,7 +20,7 @@ def train_multilabel_classifier(X, y):
     return classifier
 
 
-def evaluate_multilabel(classifier, X, y, label_names):
+"""def evaluate_multilabel(classifier, X, y, label_names):
     predictions = classifier.predict(X)
     h_loss = hamming_loss(y, predictions)
     f1_micro = f1_score(y, predictions, average="micro")
@@ -28,4 +28,19 @@ def evaluate_multilabel(classifier, X, y, label_names):
     print(f"Hamming loss: {h_loss:.4f}  (fraction of wrong individual label predictions)")
     print(f"F1 micro:     {f1_micro:.4f}  (dominated by common labels)")
     print(f"F1 macro:     {f1_macro:.4f}  (rare labels weighted equally to common ones)")
-    return predictions
+    return predictions """
+
+def evaluate_multilabel(classifier, X, y, label_names, threshold=0.5):
+    probabilities = classifier.predict_proba(X)
+    predictions = (probabilities >= threshold).astype(int)
+
+    h_loss = hamming_loss(y, predictions)
+    f1_micro = f1_score(y, predictions, average="micro")
+    f1_macro = f1_score(y, predictions, average="macro")
+
+    print(f"Threshold:    {threshold:.2f}")
+    print(f"Hamming loss: {h_loss:.4f}  (fraction of wrong individual label predictions)")
+    print(f"F1 micro:     {f1_micro:.4f}  (dominated by common labels)")
+    print(f"F1 macro:     {f1_macro:.4f}  (rare labels weighted equally to common ones)")
+
+    return predictions    
